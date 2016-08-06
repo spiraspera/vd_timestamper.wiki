@@ -7,6 +7,7 @@ For example, you need to convert 22/01/2016 (22 January 2016) into unix time sta
 `vd_timestamper($date='22/01/2016');`
 
 Possible function calls could be:
+
 `vd_timestamper($date='31/12/2016', $input_type='dd-mm-yyyy', $return_type='yyyy-mm-dd');`
 or
 `vd_timestamper($date='31/12/2016', $input_type='dd-mm-yyyy');`
